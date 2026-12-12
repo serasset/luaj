@@ -1,4 +1,4 @@
-/*******************************************************************************
+/*------------------------------------------------------------------------------
 * Copyright (c) 2009 Luaj.org. All rights reserved.
 *
 * Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -101,17 +101,17 @@ public class TableLib extends TwoArgFunction {
 
 		@Override
 		public LuaValue call(LuaValue list, LuaValue sep) {
-			return list.checktable().concat(sep.checkstring(), 1, list.length());
+			return list.checktable().concat(sep.optstring(EMPTYSTRING), 1, list.length());
 		}
 
 		@Override
 		public LuaValue call(LuaValue list, LuaValue sep, LuaValue i) {
-			return list.checktable().concat(sep.checkstring(), i.checkint(), list.length());
+			return list.checktable().concat(sep.optstring(EMPTYSTRING), i.optint(1), list.length());
 		}
 
 		@Override
 		public LuaValue call(LuaValue list, LuaValue sep, LuaValue i, LuaValue j) {
-			return list.checktable().concat(sep.checkstring(), i.checkint(), j.checkint());
+			return list.checktable().concat(sep.optstring(EMPTYSTRING), i.optint(1), j.optint(list.length()));
 		}
 	}
 
