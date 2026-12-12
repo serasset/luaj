@@ -6,7 +6,7 @@
 	<parent>
 		<groupId>org.luaj</groupId>
 		<artifactId>luaj-parent</artifactId>
-		<version>3.0.6-GS</version>
+		<version>3.0.7-GS</version>
 	</parent>
 
 	<artifactId>luaj-test</artifactId>
