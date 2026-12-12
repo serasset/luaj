@@ -11,3 +11,5 @@ target/
 /.idea/codeStyles/Project.xml
 /.idea/vcs.xml
 .DS_Store
+/.idea/uiDesigner.xml
+/.idea/luaj.iml
